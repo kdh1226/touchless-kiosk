@@ -89,7 +89,15 @@ README.md
 ## 실행 방법
 
 ```cmd
-cd C:\Users\hyung\Desktop\영상처리
+git clone https://github.com/kdh1226/touchless-kiosk.git
+cd touchless-kiosk
+pip install -r requirements.txt
+python main.py
+```
+
+이미 프로젝트 폴더를 받아둔 경우에는 해당 폴더에서 아래 명령만 실행하면 됩니다.
+
+```cmd
 pip install -r requirements.txt
 python main.py
 ```
